@@ -1,0 +1,15 @@
+﻿# OS / editors
+.DS_Store
+Thumbs.db
+*.swp
+
+# Node / build
+node_modules/
+dist/
+
+# Временные
+*.log
+deploy-temp/
+
+# Служебные файлы favicon-генераторов
+favicon_files/
